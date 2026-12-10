@@ -2,8 +2,6 @@
 
 Uma Pokédex web com visual inspirado nos dispositivos clássicos da franquia Pokémon. Desenvolvida com **React**, **Tailwind CSS** e **PokéAPI**, a aplicação transforma a consulta de dados dos Pokémon em uma experiência que simula o uso de uma Pokédex física.
 
-🔗 **Acesse a aplicação:** https://pokedex-opal-seven.vercel.app/
-
 ---
 
 ## Sobre o projeto
